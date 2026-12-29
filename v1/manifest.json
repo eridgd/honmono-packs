@@ -1,0 +1,25 @@
+{
+  "manifest_version": 1,
+  "packs": {
+    "dictionary": {
+      "version": "2026.12.29",
+      "format": 1,
+      "url": "https://github.com/eridgd/honmono-packs/releases/download/packs-2026.12.29/dictionary-2026.12.29.zip",
+      "sha256": "32a5393313babec4107e18b503bcd2170af07eb325fcf3a62552264fcc3e0094",
+      "bytes": 46730852,
+      "unpacked_bytes": 122094061
+    },
+    "translation_npu": {
+      "version": "2026.07.10",
+      "model": "gemma-4-E2B-it_Google_Tensor_G5.litertlm",
+      "url": "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/resolve/9262660a1676eed6d0c477ab1a86344430854664/gemma-4-E2B-it_Google_Tensor_G5.litertlm",
+      "sha256": "af1082986639ecde7db95d91be6fe54f8b6b458104734c5bafc204e69d6852dc",
+      "bytes": 3113545589,
+      "soc_models": [
+        "Tensor G5"
+      ],
+      "license_url": "https://ai.google.dev/gemma/terms",
+      "litertlm_version": "0.17.0"
+    }
+  }
+}
